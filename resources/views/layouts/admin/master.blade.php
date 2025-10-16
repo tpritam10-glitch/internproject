@@ -353,7 +353,7 @@
                 </ul>
             </nav>
             <div class="sidebar-footer">
-                <p>&copy; 2025 Helpful</p>
+                <p>&copy; 2025 Sumit</p>
             </div>
         </aside>
 
